@@ -1674,7 +1674,6 @@ paths:
           name: deployment-id
           schema:
             type: string
-            default: false
           required: true
           description: |
             The deployment ID.
